@@ -1,0 +1,111 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "dhara",
+      "name": "dhara@13",
+      "profilePic": "/images/profile1.jpg"
+    },
+    {
+      "id": 2,
+      "username": "john_doe",
+      "name": "John Doe",
+      "profilePic": "/images/profile2.jpg"
+    },
+    {
+      "id": 3,
+      "username": "sara",
+      "name": "Sara Smith",
+      "profilePic": "/images/profile3.jpg"
+    }
+  ],
+
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "image": "/images/post1.jpg",
+      "caption": "Beautiful sunset 🌅",
+      "likes": 245,
+      "createdAt": "2026-06-09"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "image": "/images/post2.jpg",
+      "caption": "Weekend vibes 😎",
+      "likes": 189,
+      "createdAt": "2026-06-08"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "image": "/images/post3.jpg",
+      "caption": "Coffee time ☕",
+      "likes": 312,
+      "createdAt": "2026-06-07"
+    }
+  ],
+
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "userId": 2,
+      "text": "Awesome photo!"
+    },
+    {
+      "id": 2,
+      "postId": 1,
+      "userId": 3,
+      "text": "Amazing 😍"
+    },
+    {
+      "id": 3,
+      "postId": 2,
+      "userId": 1,
+      "text": "Nice click 📸"
+    }
+  ],
+
+  "stories": [
+    {
+      "id": 1,
+      "userId": 1,
+      "image": "/images/story1.jpg"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "image": "/images/story2.jpg"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "image": "/images/story3.jpg"
+    }
+  ],
+
+  "Suggestion": [
+    {
+      "id": 1,
+      "username": "dhara",
+      "name": "dhara@13",
+      "profilePic": "/images/profile1.jpg"
+    },
+    {
+      "id": 2,
+      "username": "doe",
+      "name": "John Doe",
+      "profilePic": "/images/profile2.jpg"
+    },
+    {
+      "id": 3,
+      "username": "sara",
+      "name": "Sara Smith",
+      "profilePic": "/images/profile3.jpg"
+    }
+  ]
+
+  
+}
